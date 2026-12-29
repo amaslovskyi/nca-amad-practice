@@ -1,0 +1,12 @@
+models:
+  - type: main
+    engine: openai            # Ollama speaks the same language as the OpenAI API
+    model: nemotron-3.5-bolt:e2b-nvfp4
+    parameters:
+      base_url: http://localhost:11434/v1
+      api_key: EMPTY          # local model, no key
+      reasoning_effort: none  # answer at once, without thinking
+rails:
+  input:
+    flows:
+      - self check input
